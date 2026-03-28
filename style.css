@@ -1,0 +1,38 @@
+body {
+  background: #0F0F1A;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: limegreen;
+  color: black;
+  font-weight: bold;
+}
+
+.card {
+  background: linear-gradient(45deg, purple, blue);
+  padding: 30px;
+  margin: 15px;
+  border-radius: 20px;
+}
+#exerciseBox {
+  white-space: pre-line;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.6;
+}
